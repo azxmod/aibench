@@ -18,8 +18,8 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"github.com/petrsx/aibench/internal/pricing"
-	"github.com/petrsx/aibench/internal/tui"
+	"github.com/azxmod/aibench/internal/pricing"
+	"github.com/azxmod/aibench/internal/tui"
 
 	tea "charm.land/bubbletea/v2"
 )

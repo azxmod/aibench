@@ -25,4 +25,4 @@ var SchemaJSON []byte
 // git ref, so anyone wanting a frozen editor schema swaps main for an
 // artifacts tag or SHA by hand; SchemaStore registration would retire
 // the modeline entirely.
-const SchemaURL = "https://raw.githubusercontent.com/petrsx/aibench/main/schema/aibench.schema.json"
+const SchemaURL = "https://raw.githubusercontent.com/azxmod/aibench/main/schema/aibench.schema.json"

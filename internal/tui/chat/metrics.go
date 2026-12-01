@@ -7,13 +7,13 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/petrsx/aibench/internal/capture"
-	"github.com/petrsx/aibench/internal/pricing"
-	"github.com/petrsx/aibench/internal/provider"
-	"github.com/petrsx/aibench/internal/store"
-	"github.com/petrsx/aibench/internal/tui/render"
-	"github.com/petrsx/aibench/internal/tui/selection"
-	"github.com/petrsx/aibench/internal/tui/theme"
+	"github.com/azxmod/aibench/internal/capture"
+	"github.com/azxmod/aibench/internal/pricing"
+	"github.com/azxmod/aibench/internal/provider"
+	"github.com/azxmod/aibench/internal/store"
+	"github.com/azxmod/aibench/internal/tui/render"
+	"github.com/azxmod/aibench/internal/tui/selection"
+	"github.com/azxmod/aibench/internal/tui/theme"
 )
 
 // metricsGroup is one section of the metrics panel; adding a group here is all

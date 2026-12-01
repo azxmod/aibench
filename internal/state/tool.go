@@ -10,8 +10,8 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 
-	"github.com/petrsx/aibench/internal/provider"
-	"github.com/petrsx/aibench/internal/store"
+	"github.com/azxmod/aibench/internal/provider"
+	"github.com/azxmod/aibench/internal/store"
 )
 
 // ToolResultMsg carries one finished tool run into the message loop.

@@ -11,8 +11,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/petrsx/aibench/internal/config"
-	"github.com/petrsx/aibench/internal/preset"
+	"github.com/azxmod/aibench/internal/config"
+	"github.com/azxmod/aibench/internal/preset"
 )
 
 // Script selection for `send --script`: pick one of the active prompt

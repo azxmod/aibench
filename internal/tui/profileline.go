@@ -15,7 +15,7 @@ import (
 
 	"charm.land/lipgloss/v2"
 
-	"github.com/petrsx/aibench/internal/tui/theme"
+	"github.com/azxmod/aibench/internal/tui/theme"
 )
 
 // profileLine is the strip — labeled fields, pipe-separated:

@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/petrsx/aibench/internal/provider"
-	"github.com/petrsx/aibench/internal/store"
+	"github.com/azxmod/aibench/internal/provider"
+	"github.com/azxmod/aibench/internal/store"
 )
 
 // benchTranscript builds a session the size a real testing afternoon reaches:

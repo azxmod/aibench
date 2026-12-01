@@ -21,8 +21,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/petrsx/aibench/internal/capture"
-	"github.com/petrsx/aibench/internal/config"
+	"github.com/azxmod/aibench/internal/capture"
+	"github.com/azxmod/aibench/internal/config"
 )
 
 // Message roles, matching the request-body values across providers.

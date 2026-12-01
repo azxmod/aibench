@@ -7,8 +7,8 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/petrsx/aibench/internal/capture"
-	"github.com/petrsx/aibench/internal/config"
+	"github.com/azxmod/aibench/internal/capture"
+	"github.com/azxmod/aibench/internal/config"
 )
 
 // TestSpecRequestIDSwitch verifies the request-id metric shows the

@@ -14,7 +14,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/petrsx/aibench/internal/preset"
+	"github.com/azxmod/aibench/internal/preset"
 )
 
 // starterScript is one loaded starter file of the active set: a named,

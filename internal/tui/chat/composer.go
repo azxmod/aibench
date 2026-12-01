@@ -15,7 +15,7 @@ import (
 	tea "charm.land/bubbletea/v2"
 	"charm.land/lipgloss/v2"
 
-	"github.com/petrsx/aibench/internal/preset"
+	"github.com/azxmod/aibench/internal/preset"
 )
 
 // newTextarea builds a textarea in the app's style: themed prompt, no bright

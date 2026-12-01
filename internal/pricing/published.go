@@ -25,7 +25,7 @@ import (
 
 // DefaultPricingURL is the published pricing.yaml. Overridable via the
 // PRICING_URL env or the `cost update --url` flag.
-const DefaultPricingURL = "https://raw.githubusercontent.com/petrsx/aibench/main/pricing/pricing.yaml"
+const DefaultPricingURL = "https://raw.githubusercontent.com/azxmod/aibench/main/pricing/pricing.yaml"
 
 // PricingURL resolves the source: the argument, else PRICING_URL, else
 // the published default.

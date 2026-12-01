@@ -16,7 +16,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/petrsx/aibench/internal/capture"
+	"github.com/azxmod/aibench/internal/capture"
 )
 
 // alwaysRedacted are the standard auth headers whose value never shows,

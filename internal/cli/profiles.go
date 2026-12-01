@@ -11,7 +11,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/petrsx/aibench/internal/config"
+	"github.com/azxmod/aibench/internal/config"
 )
 
 // The profiles command tree: the config file's `profiles:` axis. Bare

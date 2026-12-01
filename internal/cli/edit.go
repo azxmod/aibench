@@ -12,8 +12,8 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/petrsx/aibench/internal/config"
-	"github.com/petrsx/aibench/internal/prefs"
+	"github.com/azxmod/aibench/internal/config"
+	"github.com/azxmod/aibench/internal/prefs"
 )
 
 // The `edit` verbs (`profiles edit`, `pricing edit`) hand one of the

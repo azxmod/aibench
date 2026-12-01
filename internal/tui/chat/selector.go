@@ -10,7 +10,7 @@ import (
 
 	"charm.land/lipgloss/v2"
 
-	"github.com/petrsx/aibench/internal/tui/theme"
+	"github.com/azxmod/aibench/internal/tui/theme"
 )
 
 // The selector: the command menu's options stage, replacing the

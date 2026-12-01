@@ -14,7 +14,7 @@ var Version = "dev"
 const (
 	Copyright  = "Copyright (C) 2026 Petr Stupka"
 	License    = "MIT"
-	LicenseURL = "https://github.com/petrsx/aibench/blob/main/LICENSE"
+	LicenseURL = "https://github.com/azxmod/aibench/blob/main/LICENSE"
 )
 
 // Notice is the credit shown by --version and at the top of the key

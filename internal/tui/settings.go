@@ -19,11 +19,11 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 
-	"github.com/petrsx/aibench/internal/applog"
-	"github.com/petrsx/aibench/internal/config"
-	"github.com/petrsx/aibench/internal/prefs"
-	"github.com/petrsx/aibench/internal/tui/screen"
-	"github.com/petrsx/aibench/internal/tui/theme"
+	"github.com/azxmod/aibench/internal/applog"
+	"github.com/azxmod/aibench/internal/config"
+	"github.com/azxmod/aibench/internal/prefs"
+	"github.com/azxmod/aibench/internal/tui/screen"
+	"github.com/azxmod/aibench/internal/tui/theme"
 )
 
 // Row keys — the shell's own vocabulary, matched in applySetting.

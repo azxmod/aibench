@@ -13,7 +13,7 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 
-	"github.com/petrsx/aibench/internal/store"
+	"github.com/azxmod/aibench/internal/store"
 )
 
 // startScript begins playback of one script (an index into m.scripts).

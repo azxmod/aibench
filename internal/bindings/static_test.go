@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/petrsx/aibench/internal/provider"
+	"github.com/azxmod/aibench/internal/provider"
 )
 
 func TestStaticResultShapes(t *testing.T) {

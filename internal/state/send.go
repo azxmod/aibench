@@ -11,9 +11,9 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 
-	"github.com/petrsx/aibench/internal/bindings"
-	"github.com/petrsx/aibench/internal/provider"
-	"github.com/petrsx/aibench/internal/store"
+	"github.com/azxmod/aibench/internal/bindings"
+	"github.com/azxmod/aibench/internal/provider"
+	"github.com/azxmod/aibench/internal/store"
 )
 
 // Send starts a send: it stashes the request inputs (system prompt, params,

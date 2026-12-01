@@ -14,8 +14,8 @@ package chat
 // by the turn and validated by the length it was derived at.
 
 import (
-	"github.com/petrsx/aibench/internal/store"
-	"github.com/petrsx/aibench/internal/tui/render"
+	"github.com/azxmod/aibench/internal/store"
+	"github.com/azxmod/aibench/internal/tui/render"
 )
 
 // derived is one turn's cached presentation. The have-flags matter: a turn

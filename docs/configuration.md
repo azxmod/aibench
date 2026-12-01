@@ -163,7 +163,7 @@ completion and checking as you type, keep the modeline the starter file
 comes with:
 
 ```yaml
-# yaml-language-server: $schema=https://raw.githubusercontent.com/petrsx/aibench/main/schema/aibench.schema.json
+# yaml-language-server: $schema=https://raw.githubusercontent.com/azxmod/aibench/main/schema/aibench.schema.json
 ```
 
 It points at the schema published from this repo, so your editor has

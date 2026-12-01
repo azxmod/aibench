@@ -15,8 +15,8 @@ import (
 	"github.com/openai/openai-go/v3/responses"
 	"github.com/openai/openai-go/v3/shared"
 
-	"github.com/petrsx/aibench/internal/capture"
-	"github.com/petrsx/aibench/internal/config"
+	"github.com/azxmod/aibench/internal/capture"
+	"github.com/azxmod/aibench/internal/config"
 )
 
 // responsesSpec presents the OpenAI Responses API on either host. The

@@ -15,11 +15,11 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/petrsx/aibench/internal/app"
-	"github.com/petrsx/aibench/internal/applog"
-	"github.com/petrsx/aibench/internal/config"
-	"github.com/petrsx/aibench/internal/prefs"
-	"github.com/petrsx/aibench/internal/version"
+	"github.com/azxmod/aibench/internal/app"
+	"github.com/azxmod/aibench/internal/applog"
+	"github.com/azxmod/aibench/internal/config"
+	"github.com/azxmod/aibench/internal/prefs"
+	"github.com/azxmod/aibench/internal/version"
 )
 
 // Execute runs the CLI; the build version comes from internal/version.

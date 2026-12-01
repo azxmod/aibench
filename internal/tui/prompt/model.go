@@ -20,13 +20,13 @@ import (
 	tea "charm.land/bubbletea/v2"
 	"charm.land/lipgloss/v2"
 
-	"github.com/petrsx/aibench/internal/bindings"
-	"github.com/petrsx/aibench/internal/preset"
-	"github.com/petrsx/aibench/internal/provider"
-	"github.com/petrsx/aibench/internal/tui/find"
-	"github.com/petrsx/aibench/internal/tui/notify"
-	"github.com/petrsx/aibench/internal/tui/render"
-	"github.com/petrsx/aibench/internal/tui/theme"
+	"github.com/azxmod/aibench/internal/bindings"
+	"github.com/azxmod/aibench/internal/preset"
+	"github.com/azxmod/aibench/internal/provider"
+	"github.com/azxmod/aibench/internal/tui/find"
+	"github.com/azxmod/aibench/internal/tui/notify"
+	"github.com/azxmod/aibench/internal/tui/render"
+	"github.com/azxmod/aibench/internal/tui/theme"
 )
 
 // ReloadMsg fires when the prompt file changes on disk; SaveMsg is the

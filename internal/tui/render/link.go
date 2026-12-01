@@ -13,7 +13,7 @@ import "github.com/charmbracelet/x/ansi"
 // RepoURL is the project's home. The docs are read from it rather than
 // from a checkout, since the app is installed as a binary far more often
 // than it is cloned.
-const RepoURL = "github.com/petrsx/aibench"
+const RepoURL = "github.com/azxmod/aibench"
 
 // Link wraps text in an OSC 8 hyperlink to an https uri given without
 // its scheme.

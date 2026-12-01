@@ -10,9 +10,9 @@ import (
 
 	"github.com/charmbracelet/x/ansi"
 
-	"github.com/petrsx/aibench/internal/capture"
-	"github.com/petrsx/aibench/internal/provider"
-	"github.com/petrsx/aibench/internal/store"
+	"github.com/azxmod/aibench/internal/capture"
+	"github.com/azxmod/aibench/internal/provider"
+	"github.com/azxmod/aibench/internal/store"
 )
 
 // TestRuleStaysInItsExchange pins the rule's reach: three questions, each

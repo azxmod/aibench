@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://raw.githubusercontent.com/petrsx/aibench/main/schema/aibench.schema.json",
+  "$id": "https://raw.githubusercontent.com/azxmod/aibench/main/schema/aibench.schema.json",
   "title": "aibench config",
   "description": "Config for aibench (aibench.yaml): profiles say which gateway/provider to talk to, prompt sets say what is being tested — the two switch independently. Mirrors the strict parser in internal/config — unknown keys are errors there and here. The app never writes this file; it persists into settings.json beside it.",
   "type": "object",

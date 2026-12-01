@@ -6,7 +6,7 @@ package state
 import (
 	tea "charm.land/bubbletea/v2"
 
-	"github.com/petrsx/aibench/internal/capture"
+	"github.com/azxmod/aibench/internal/capture"
 )
 
 // CaptureMsg carries a captured HTTP event into the message loop.

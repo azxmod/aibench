@@ -26,10 +26,10 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 
-	"github.com/petrsx/aibench/internal/capture"
-	"github.com/petrsx/aibench/internal/config"
-	"github.com/petrsx/aibench/internal/provider"
-	"github.com/petrsx/aibench/internal/tui"
+	"github.com/azxmod/aibench/internal/capture"
+	"github.com/azxmod/aibench/internal/config"
+	"github.com/azxmod/aibench/internal/provider"
+	"github.com/azxmod/aibench/internal/tui"
 )
 
 // cfgFor is a chat-api endpoint config pointed at base; an unroutable

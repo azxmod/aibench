@@ -18,7 +18,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/petrsx/aibench/internal/provider"
+	"github.com/azxmod/aibench/internal/provider"
 )
 
 // maxResultBytes caps a tool result fed back to the model, mirroring the

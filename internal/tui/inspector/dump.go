@@ -6,12 +6,12 @@ package inspector
 import (
 	"fmt"
 
-	"github.com/petrsx/aibench/internal/capture"
-	"github.com/petrsx/aibench/internal/store"
-	"github.com/petrsx/aibench/internal/tui/find"
-	"github.com/petrsx/aibench/internal/tui/render"
-	"github.com/petrsx/aibench/internal/tui/selection"
-	"github.com/petrsx/aibench/internal/tui/theme"
+	"github.com/azxmod/aibench/internal/capture"
+	"github.com/azxmod/aibench/internal/store"
+	"github.com/azxmod/aibench/internal/tui/find"
+	"github.com/azxmod/aibench/internal/tui/render"
+	"github.com/azxmod/aibench/internal/tui/selection"
+	"github.com/azxmod/aibench/internal/tui/theme"
 )
 
 // Content derivation: the shown record's capture data turned into the

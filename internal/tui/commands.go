@@ -21,8 +21,8 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 
-	"github.com/petrsx/aibench/internal/config"
-	"github.com/petrsx/aibench/internal/tui/chat"
+	"github.com/azxmod/aibench/internal/config"
+	"github.com/azxmod/aibench/internal/tui/chat"
 )
 
 // Command names — the shell's own vocabulary, matched in runCommand.

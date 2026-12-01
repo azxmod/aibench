@@ -13,7 +13,7 @@ import (
 
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
-	"github.com/petrsx/aibench/internal/provider"
+	"github.com/azxmod/aibench/internal/provider"
 )
 
 // newMCPServer runs an in-process MCP server over streamable HTTP with an

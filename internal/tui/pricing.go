@@ -10,7 +10,7 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 
-	"github.com/petrsx/aibench/internal/pricing"
+	"github.com/azxmod/aibench/internal/pricing"
 )
 
 // Pricing, shell-side: the model-rates table the Metrics cost/context

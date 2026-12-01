@@ -17,7 +17,7 @@ import (
 )
 
 // releasesURL is a var so tests can point it at a stub.
-var releasesURL = "https://api.github.com/repos/petrsx/aibench/releases/latest"
+var releasesURL = "https://api.github.com/repos/azxmod/aibench/releases/latest"
 
 const cacheTTL = 24 * time.Hour
 

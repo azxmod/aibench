@@ -6,8 +6,8 @@ package store
 import (
 	"testing"
 
-	"github.com/petrsx/aibench/internal/capture"
-	"github.com/petrsx/aibench/internal/provider"
+	"github.com/azxmod/aibench/internal/capture"
+	"github.com/azxmod/aibench/internal/provider"
 )
 
 // TestExportImportRoundTrip pins the persistence seam: an exported

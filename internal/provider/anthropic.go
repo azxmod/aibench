@@ -10,8 +10,8 @@ import (
 	anthropic "github.com/anthropics/anthropic-sdk-go"
 	"github.com/anthropics/anthropic-sdk-go/option"
 
-	"github.com/petrsx/aibench/internal/capture"
-	"github.com/petrsx/aibench/internal/config"
+	"github.com/azxmod/aibench/internal/capture"
+	"github.com/azxmod/aibench/internal/config"
 )
 
 // anthropicMaxTokens is the Messages API's required output cap; used when

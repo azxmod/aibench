@@ -17,7 +17,7 @@ import (
 
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
-	"github.com/petrsx/aibench/internal/provider"
+	"github.com/azxmod/aibench/internal/provider"
 )
 
 func runMCP(ctx context.Context, b Binding, call provider.ToolCall) (string, error) {

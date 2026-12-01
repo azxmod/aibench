@@ -17,10 +17,10 @@ import (
 	tea "charm.land/bubbletea/v2"
 	"charm.land/lipgloss/v2"
 
-	"github.com/petrsx/aibench/internal/bindings"
-	"github.com/petrsx/aibench/internal/capture"
-	"github.com/petrsx/aibench/internal/provider"
-	"github.com/petrsx/aibench/internal/store"
+	"github.com/azxmod/aibench/internal/bindings"
+	"github.com/azxmod/aibench/internal/capture"
+	"github.com/azxmod/aibench/internal/provider"
+	"github.com/azxmod/aibench/internal/store"
 )
 
 // maxToolRounds caps the tool loop per send, so a model that keeps

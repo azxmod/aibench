@@ -9,7 +9,7 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 
-	"github.com/petrsx/aibench/internal/preset"
+	"github.com/azxmod/aibench/internal/preset"
 )
 
 // Preset round-tripping: the prompt file's frontmatter params load into

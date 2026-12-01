@@ -1,4 +1,4 @@
-module github.com/petrsx/aibench
+module github.com/azxmod/aibench
 
 go 1.26.1
 

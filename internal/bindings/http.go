@@ -19,7 +19,7 @@ import (
 
 	"github.com/tidwall/gjson"
 
-	"github.com/petrsx/aibench/internal/provider"
+	"github.com/azxmod/aibench/internal/provider"
 )
 
 func runHTTP(ctx context.Context, b Binding, call provider.ToolCall) (string, error) {

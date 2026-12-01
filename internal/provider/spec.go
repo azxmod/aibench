@@ -7,8 +7,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/petrsx/aibench/internal/capture"
-	"github.com/petrsx/aibench/internal/config"
+	"github.com/azxmod/aibench/internal/capture"
+	"github.com/azxmod/aibench/internal/config"
 )
 
 // Candidate maps one concrete response header to the label shown when it

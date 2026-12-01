@@ -47,17 +47,17 @@ the three tabs, records and exchanges, commands, keys.
 **Package manager.** macOS / Linux (Homebrew):
 
 ```sh
-brew install --cask petrsx/tap/aibench
+brew install --cask azxmod/tap/aibench
 ```
 
 Windows (winget):
 
 ```sh
-winget install petrsx.aibench
+winget install azxmod.aibench
 ```
 
 **A binary.** Every release on the
-[releases page](https://github.com/petrsx/aibench/releases) has an archive
+[releases page](https://github.com/azxmod/aibench/releases) has an archive
 per platform — macOS and Linux as `.tar.gz`, Windows as `.zip`, both amd64
 and arm64. Unpack it, put `aibench` somewhere on your `PATH`, and check it
 answers `aibench --version`.
@@ -65,7 +65,7 @@ answers `aibench --version`.
 **With Go**, if you already have the toolchain:
 
 ```sh
-go install github.com/petrsx/aibench@latest
+go install github.com/azxmod/aibench@latest
 ```
 
 To build from a checkout, see [CONTRIBUTING.md](CONTRIBUTING.md).
@@ -88,7 +88,7 @@ Profiles live in `aibench.yaml`; credentials live in env files the
 profile names — never in the yaml.
 
 ```yaml
-# yaml-language-server: $schema=https://raw.githubusercontent.com/petrsx/aibench/main/schema/aibench.schema.json
+# yaml-language-server: $schema=https://raw.githubusercontent.com/azxmod/aibench/main/schema/aibench.schema.json
 prompts:
   weather:                   # a prompt set: what you're testing (a profile pins one)
     instructions: prompt.md  # system prompt (markdown + frontmatter params)
@@ -122,6 +122,7 @@ the app remembers between runs goes into a `settings.json` beside it.
 | [Tools](docs/tool-catalog.md) | declaring tools and executing them (http, static, mcp) |
 | [Pricing](docs/pricing.md) | model rates behind the cost rows |
 | [Command line](docs/cli.md) | `aibench send` and the other commands that work without the TUI |
+| [Privacy](docs/privacy.md) | what leaves your machine, where it goes, and what stays on disk |
 
 ## Built with
 

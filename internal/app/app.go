@@ -15,19 +15,19 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 
-	"github.com/petrsx/aibench/internal/applog"
-	"github.com/petrsx/aibench/internal/capture"
-	"github.com/petrsx/aibench/internal/config"
-	"github.com/petrsx/aibench/internal/fswatch"
-	"github.com/petrsx/aibench/internal/prefs"
-	"github.com/petrsx/aibench/internal/pricing"
-	"github.com/petrsx/aibench/internal/provider"
-	"github.com/petrsx/aibench/internal/tui"
-	"github.com/petrsx/aibench/internal/version"
+	"github.com/azxmod/aibench/internal/applog"
+	"github.com/azxmod/aibench/internal/capture"
+	"github.com/azxmod/aibench/internal/config"
+	"github.com/azxmod/aibench/internal/fswatch"
+	"github.com/azxmod/aibench/internal/prefs"
+	"github.com/azxmod/aibench/internal/pricing"
+	"github.com/azxmod/aibench/internal/provider"
+	"github.com/azxmod/aibench/internal/tui"
+	"github.com/azxmod/aibench/internal/version"
 )
 
 // repoURL is where a crash gets reported.
-const repoURL = "https://github.com/petrsx/aibench"
+const repoURL = "https://github.com/azxmod/aibench"
 
 // Run resolves the environment into a running TUI: config + active
 // profile, the capturing provider client, the hot-reload watchers, the

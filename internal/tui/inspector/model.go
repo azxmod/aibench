@@ -16,12 +16,12 @@ import (
 	tea "charm.land/bubbletea/v2"
 	"charm.land/lipgloss/v2"
 
-	"github.com/petrsx/aibench/internal/state"
-	"github.com/petrsx/aibench/internal/tui/find"
-	"github.com/petrsx/aibench/internal/tui/notify"
-	"github.com/petrsx/aibench/internal/tui/render"
-	"github.com/petrsx/aibench/internal/tui/selection"
-	"github.com/petrsx/aibench/internal/tui/theme"
+	"github.com/azxmod/aibench/internal/state"
+	"github.com/azxmod/aibench/internal/tui/find"
+	"github.com/azxmod/aibench/internal/tui/notify"
+	"github.com/azxmod/aibench/internal/tui/render"
+	"github.com/azxmod/aibench/internal/tui/selection"
+	"github.com/azxmod/aibench/internal/tui/theme"
 )
 
 // The request/response sub-views, toggled with tab or a label click.

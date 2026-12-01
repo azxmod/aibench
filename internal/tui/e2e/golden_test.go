@@ -29,7 +29,7 @@ import (
 	"github.com/charmbracelet/x/ansi"
 	"github.com/charmbracelet/x/exp/golden"
 
-	"github.com/petrsx/aibench/internal/tui/render"
+	"github.com/azxmod/aibench/internal/tui/render"
 )
 
 // goldenWidth is the width the golden tests render at; the column split

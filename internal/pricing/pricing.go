@@ -18,7 +18,7 @@ import (
 	"github.com/spf13/viper"
 	"gopkg.in/yaml.v3"
 
-	"github.com/petrsx/aibench/internal/config"
+	"github.com/azxmod/aibench/internal/config"
 )
 
 // Rates is the price of one model: USD per 1M input/output tokens and the

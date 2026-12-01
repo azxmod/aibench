@@ -17,10 +17,10 @@ import (
 	"charm.land/lipgloss/v2"
 	"github.com/charmbracelet/x/ansi"
 
-	"github.com/petrsx/aibench/internal/provider"
-	"github.com/petrsx/aibench/internal/store"
-	"github.com/petrsx/aibench/internal/tui/render"
-	"github.com/petrsx/aibench/internal/tui/theme"
+	"github.com/azxmod/aibench/internal/provider"
+	"github.com/azxmod/aibench/internal/store"
+	"github.com/azxmod/aibench/internal/tui/render"
+	"github.com/azxmod/aibench/internal/tui/theme"
 )
 
 // builder collects the transcript as it is written: the lines, the groups

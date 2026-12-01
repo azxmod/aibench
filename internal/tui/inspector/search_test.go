@@ -9,10 +9,10 @@ import (
 	"charm.land/bubbles/v2/spinner"
 	tea "charm.land/bubbletea/v2"
 
-	"github.com/petrsx/aibench/internal/capture"
-	"github.com/petrsx/aibench/internal/provider"
-	"github.com/petrsx/aibench/internal/state"
-	"github.com/petrsx/aibench/internal/store"
+	"github.com/azxmod/aibench/internal/capture"
+	"github.com/azxmod/aibench/internal/provider"
+	"github.com/azxmod/aibench/internal/state"
+	"github.com/azxmod/aibench/internal/store"
 )
 
 func TestSearchMatchesStyledDump(t *testing.T) {

@@ -8,6 +8,6 @@
 // internal/cli.
 package main
 
-import "github.com/petrsx/aibench/internal/cli"
+import "github.com/azxmod/aibench/internal/cli"
 
 func main() { cli.Execute() }

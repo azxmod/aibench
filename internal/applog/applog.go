@@ -18,7 +18,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/petrsx/aibench/internal/config"
+	"github.com/azxmod/aibench/internal/config"
 )
 
 // maxSize is the size guard: above it the file rotates to .old on Init —

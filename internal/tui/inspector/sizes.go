@@ -8,9 +8,9 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/petrsx/aibench/internal/provider"
-	"github.com/petrsx/aibench/internal/store"
-	"github.com/petrsx/aibench/internal/tui/render"
+	"github.com/azxmod/aibench/internal/provider"
+	"github.com/azxmod/aibench/internal/store"
+	"github.com/azxmod/aibench/internal/tui/render"
 )
 
 // The request size breakdown: total sent bytes plus per-message rows

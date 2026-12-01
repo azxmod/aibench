@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/petrsx/aibench/internal/tui/theme"
+	"github.com/azxmod/aibench/internal/tui/theme"
 )
 
 // TestCompactNum pins the axis-label abbreviation: narrow columns, no

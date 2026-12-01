@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=https://raw.githubusercontent.com/petrsx/aibench/main/schema/aibench.schema.json
+# yaml-language-server: $schema=https://raw.githubusercontent.com/azxmod/aibench/main/schema/aibench.schema.json
 #
 # The config the recorded demos run against — two profiles pointed at
 # scripts/mockendpoint, never a real gateway. Kept generic on purpose:

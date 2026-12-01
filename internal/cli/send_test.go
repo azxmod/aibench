@@ -15,7 +15,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/petrsx/aibench/internal/config"
+	"github.com/azxmod/aibench/internal/config"
 )
 
 // TestRunSend drives the one-shot CLI send against a mock chat endpoint:

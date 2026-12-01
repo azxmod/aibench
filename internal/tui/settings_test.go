@@ -12,10 +12,10 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 
-	"github.com/petrsx/aibench/internal/config"
-	"github.com/petrsx/aibench/internal/prefs"
-	"github.com/petrsx/aibench/internal/provider"
-	"github.com/petrsx/aibench/internal/tui/chat"
+	"github.com/azxmod/aibench/internal/config"
+	"github.com/azxmod/aibench/internal/prefs"
+	"github.com/azxmod/aibench/internal/provider"
+	"github.com/azxmod/aibench/internal/tui/chat"
 )
 
 // arrow builds one of the screen's navigation keys.

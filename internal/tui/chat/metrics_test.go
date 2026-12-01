@@ -9,8 +9,8 @@ import (
 
 	"github.com/charmbracelet/x/ansi"
 
-	"github.com/petrsx/aibench/internal/provider"
-	"github.com/petrsx/aibench/internal/tui/theme"
+	"github.com/azxmod/aibench/internal/provider"
+	"github.com/azxmod/aibench/internal/tui/theme"
 )
 
 // TestTokenRowsWearTheGraphColours pins the one distinction in this panel

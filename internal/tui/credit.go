@@ -17,8 +17,8 @@ import (
 
 	"charm.land/lipgloss/v2"
 
-	"github.com/petrsx/aibench/internal/tui/render"
-	"github.com/petrsx/aibench/internal/version"
+	"github.com/azxmod/aibench/internal/tui/render"
+	"github.com/azxmod/aibench/internal/version"
 )
 
 // repoURL is the project's home, clickable where the terminal supports

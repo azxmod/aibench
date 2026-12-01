@@ -12,9 +12,9 @@ import (
 
 	"github.com/charmbracelet/x/ansi"
 
-	"github.com/petrsx/aibench/internal/preset"
-	"github.com/petrsx/aibench/internal/provider"
-	"github.com/petrsx/aibench/internal/tui/render"
+	"github.com/azxmod/aibench/internal/preset"
+	"github.com/azxmod/aibench/internal/provider"
+	"github.com/azxmod/aibench/internal/tui/render"
 )
 
 // TestCopyControl pins what the Prompt tab hands over: the prompt as the

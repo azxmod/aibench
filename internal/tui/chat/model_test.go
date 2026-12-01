@@ -14,15 +14,15 @@ import (
 	"charm.land/lipgloss/v2"
 	"github.com/charmbracelet/x/ansi"
 
-	"github.com/petrsx/aibench/internal/capture"
-	"github.com/petrsx/aibench/internal/config"
-	"github.com/petrsx/aibench/internal/preset"
-	"github.com/petrsx/aibench/internal/pricing"
-	"github.com/petrsx/aibench/internal/provider"
-	"github.com/petrsx/aibench/internal/state"
-	"github.com/petrsx/aibench/internal/store"
-	"github.com/petrsx/aibench/internal/tui/render"
-	"github.com/petrsx/aibench/internal/tui/selection"
+	"github.com/azxmod/aibench/internal/capture"
+	"github.com/azxmod/aibench/internal/config"
+	"github.com/azxmod/aibench/internal/preset"
+	"github.com/azxmod/aibench/internal/pricing"
+	"github.com/azxmod/aibench/internal/provider"
+	"github.com/azxmod/aibench/internal/state"
+	"github.com/azxmod/aibench/internal/store"
+	"github.com/azxmod/aibench/internal/tui/render"
+	"github.com/azxmod/aibench/internal/tui/selection"
 )
 
 func newChatModel() *Model {

@@ -9,8 +9,8 @@ import (
 
 	"charm.land/bubbles/v2/textinput"
 
-	"github.com/petrsx/aibench/internal/bindings"
-	"github.com/petrsx/aibench/internal/provider"
+	"github.com/azxmod/aibench/internal/bindings"
+	"github.com/azxmod/aibench/internal/provider"
 )
 
 // The params pane: one row per param the prompt file actually defines,

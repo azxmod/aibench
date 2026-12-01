@@ -11,8 +11,8 @@ package chat
 import (
 	"charm.land/lipgloss/v2"
 
-	"github.com/petrsx/aibench/internal/tui/render"
-	"github.com/petrsx/aibench/internal/tui/theme"
+	"github.com/azxmod/aibench/internal/tui/render"
+	"github.com/azxmod/aibench/internal/tui/theme"
 )
 
 // SetSize lays the panes out. top is the screen row the content region begins

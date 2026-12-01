@@ -12,7 +12,7 @@ builds:
     flags: ["-trimpath"]
     # internal/version.Version is the single version sink; the default
     # ldflags only stamp main.version, so declare them explicitly.
-    ldflags: ["-s -w -X github.com/petrsx/aibench/internal/version.Version={{.Version}}"]
+    ldflags: ["-s -w -X github.com/azxmod/aibench/internal/version.Version={{.Version}}"]
     targets: ["go_first_class"]
 
 archives:
@@ -35,14 +35,14 @@ changelog:
 # goreleaser's own docs prescribe; the guard skips it where xattr is absent.
 homebrew_casks:
   - name: aibench
-    homepage: https://github.com/petrsx/aibench
+    homepage: https://github.com/azxmod/aibench
     description: TUI for prompt engineering and testing AI endpoints
     directory: Casks
     commit_msg_template: "aibench {{ .Tag }}"
     # Don't publish release candidates to the tap.
     skip_upload: auto
     repository:
-      owner: petrsx
+      owner: azxmod
       name: homebrew-tap
       branch: main
     hooks:
@@ -54,16 +54,19 @@ homebrew_casks:
 
 winget:
   - name: aibench
-    publisher: petrsx
-    package_identifier: petrsx.aibench
+    publisher: azxmod
+    package_identifier: azxmod.aibench
     short_description: TUI for prompt engineering and testing AI endpoints
     license: MIT
-    homepage: https://github.com/petrsx/aibench
-    publisher_support_url: https://github.com/petrsx/aibench/issues
+    homepage: https://github.com/azxmod/aibench
+    publisher_support_url: https://github.com/azxmod/aibench/issues
+    # winget policy 1.5.1: a tool that sends user data anywhere needs a
+    # public privacy statement, referenced from the manifest.
+    privacy_url: https://github.com/azxmod/aibench/blob/main/docs/privacy.md
     # Don't submit release candidates upstream.
     skip_upload: auto
     repository:
-      owner: petrsx
+      owner: azxmod
       name: winget-pkgs
       branch: "aibench-{{ .Version }}"
       # The manifests go to the fork and the PR to microsoft/winget-pkgs on

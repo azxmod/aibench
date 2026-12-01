@@ -30,9 +30,9 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 
-	"github.com/petrsx/aibench/internal/config"
-	"github.com/petrsx/aibench/internal/prefs"
-	"github.com/petrsx/aibench/internal/pricing"
+	"github.com/azxmod/aibench/internal/config"
+	"github.com/azxmod/aibench/internal/prefs"
+	"github.com/azxmod/aibench/internal/pricing"
 )
 
 // editorDoneMsg carries a terminal editor's exit back into the message

@@ -8,7 +8,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/petrsx/aibench/internal/config"
+	"github.com/azxmod/aibench/internal/config"
 )
 
 // schemaCmd prints the embedded JSON Schema for aibench.yaml. Hidden: it

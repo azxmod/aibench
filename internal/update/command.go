@@ -18,9 +18,9 @@ import (
 // The published channels (see README): a Homebrew tap on macOS and Linux,
 // winget on Windows, and the Go toolchain anywhere.
 const (
-	brewFormula = "petrsx/tap/aibench"
-	wingetID    = "petrsx.aibench"
-	goModule    = "github.com/petrsx/aibench@latest"
+	brewFormula = "azxmod/tap/aibench"
+	wingetID    = "azxmod.aibench"
+	goModule    = "github.com/azxmod/aibench@latest"
 )
 
 // lookPath is a var so tests can decide what is installed.

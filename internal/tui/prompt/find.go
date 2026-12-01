@@ -12,7 +12,7 @@ package prompt
 import (
 	tea "charm.land/bubbletea/v2"
 
-	"github.com/petrsx/aibench/internal/tui/find"
+	"github.com/azxmod/aibench/internal/tui/find"
 )
 
 // openFind enters search mode (ctrl+f).

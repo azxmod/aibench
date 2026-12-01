@@ -110,9 +110,9 @@ func TestHelpLineDocksTheCredit(t *testing.T) {
 // and does not share it.
 func TestUpdateNewsTakesTheTipSlot(t *testing.T) {
 	names := [tabCount]string{"Chat", "Inspector", "Prompt"}
-	head, _ := renderHeader(120, 0, names, "the bars are buttons", "v9.9.9 · brew upgrade petrsx/tap/aibench")
+	head, _ := renderHeader(120, 0, names, "the bars are buttons", "v9.9.9 · brew upgrade azxmod/tap/aibench")
 	row := ansi.Strip(strings.Split(head, "\n")[1])
-	if !strings.Contains(row, "update: v9.9.9 · brew upgrade petrsx/tap/aibench") {
+	if !strings.Contains(row, "update: v9.9.9 · brew upgrade azxmod/tap/aibench") {
 		t.Errorf("the update news is not on the tab bar's row: %q", row)
 	}
 	if strings.Contains(row, "tip:") || strings.Contains(row, "the bars are buttons") {

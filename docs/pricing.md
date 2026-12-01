@@ -17,7 +17,7 @@ gpt-5.4-mini:
 ## Where the rates come from
 
 On a fresh install you have no pricing file, so the app fetches the
-[table published from this repo](https://github.com/petrsx/aibench/tree/main/pricing)
+[table published from this repo](https://github.com/azxmod/aibench/tree/main/pricing)
 once at launch and prices your sends with that. It gives up after a few
 seconds if you are offline, and the cost rows simply stay empty.
 

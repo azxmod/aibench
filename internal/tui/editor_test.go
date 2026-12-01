@@ -8,8 +8,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/petrsx/aibench/internal/config"
-	"github.com/petrsx/aibench/internal/provider"
+	"github.com/azxmod/aibench/internal/config"
+	"github.com/azxmod/aibench/internal/provider"
 )
 
 func TestDetaches(t *testing.T) {

@@ -10,7 +10,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/petrsx/aibench/internal/config"
+	"github.com/azxmod/aibench/internal/config"
 )
 
 // TestSettingsDefaults pins what a fresh install behaves like: no file

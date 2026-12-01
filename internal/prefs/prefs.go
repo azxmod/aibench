@@ -21,7 +21,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/petrsx/aibench/internal/config"
+	"github.com/azxmod/aibench/internal/config"
 )
 
 // Setting values that are spelled out rather than free text — the app's

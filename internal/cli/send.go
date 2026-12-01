@@ -17,14 +17,14 @@ import (
 	tea "charm.land/bubbletea/v2"
 	"github.com/spf13/cobra"
 
-	"github.com/petrsx/aibench/internal/bindings"
-	"github.com/petrsx/aibench/internal/capture"
-	"github.com/petrsx/aibench/internal/config"
-	"github.com/petrsx/aibench/internal/prefs"
-	"github.com/petrsx/aibench/internal/preset"
-	"github.com/petrsx/aibench/internal/provider"
-	"github.com/petrsx/aibench/internal/state"
-	"github.com/petrsx/aibench/internal/store"
+	"github.com/azxmod/aibench/internal/bindings"
+	"github.com/azxmod/aibench/internal/capture"
+	"github.com/azxmod/aibench/internal/config"
+	"github.com/azxmod/aibench/internal/prefs"
+	"github.com/azxmod/aibench/internal/preset"
+	"github.com/azxmod/aibench/internal/provider"
+	"github.com/azxmod/aibench/internal/state"
+	"github.com/azxmod/aibench/internal/store"
 )
 
 // sendCmd is the one-shot, non-TUI path: send a message through a profile

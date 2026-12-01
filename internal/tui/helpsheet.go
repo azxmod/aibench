@@ -17,9 +17,9 @@ import (
 	"charm.land/bubbles/v2/key"
 	"charm.land/lipgloss/v2"
 
-	"github.com/petrsx/aibench/internal/tui/find"
-	"github.com/petrsx/aibench/internal/tui/theme"
-	"github.com/petrsx/aibench/internal/version"
+	"github.com/azxmod/aibench/internal/tui/find"
+	"github.com/azxmod/aibench/internal/tui/theme"
+	"github.com/azxmod/aibench/internal/version"
 )
 
 // findHelp gets the shared find widget's bindings off a throwaway

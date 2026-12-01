@@ -6,9 +6,9 @@ package inspector
 import (
 	tea "charm.land/bubbletea/v2"
 
-	"github.com/petrsx/aibench/internal/tui/render"
-	"github.com/petrsx/aibench/internal/tui/selection"
-	"github.com/petrsx/aibench/internal/tui/theme"
+	"github.com/azxmod/aibench/internal/tui/render"
+	"github.com/azxmod/aibench/internal/tui/selection"
+	"github.com/azxmod/aibench/internal/tui/theme"
 )
 
 // posIn maps screen coordinates to a content position in the given pane —

@@ -13,7 +13,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/petrsx/aibench/internal/provider"
+	"github.com/azxmod/aibench/internal/provider"
 )
 
 func writeFile(t *testing.T, content string) string {

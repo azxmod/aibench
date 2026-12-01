@@ -5,7 +5,7 @@
    Settings   Help    tab switches · esc closes
 
   aibench dev  Copyright (C) 2026 Petr Stupka
-  MIT license — https://github.com/petrsx/aibench/blob/main/LICENSE
+  MIT license — https://github.com/azxmod/aibench/blob/main/LICENSE
 
   commands                                                         chat
   /clear              clear the conversation, start fresh          enter               send
@@ -37,4 +37,4 @@
                                                                    ctrl+r              raw/render
                                                                    shift+↑/↓           record
 
- ↑/↓ scroll • tab settings • esc close                                                  dev · github.com/petrsx/aibench
+ ↑/↓ scroll • tab settings • esc close                                                  dev · github.com/azxmod/aibench

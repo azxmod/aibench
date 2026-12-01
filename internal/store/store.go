@@ -10,8 +10,8 @@ package store
 import (
 	"time"
 
-	"github.com/petrsx/aibench/internal/capture"
-	"github.com/petrsx/aibench/internal/provider"
+	"github.com/azxmod/aibench/internal/capture"
+	"github.com/azxmod/aibench/internal/provider"
 )
 
 // Status is the lifecycle of a turn or record.

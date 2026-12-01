@@ -7,8 +7,8 @@ import (
 	"charm.land/lipgloss/v2"
 	"github.com/spf13/cobra"
 
-	"github.com/petrsx/aibench/internal/pricing"
-	"github.com/petrsx/aibench/internal/tui/theme"
+	"github.com/azxmod/aibench/internal/pricing"
+	"github.com/azxmod/aibench/internal/tui/theme"
 )
 
 // The pricing command tree: the pricing.yaml the Metrics panel reads —

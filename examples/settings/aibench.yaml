@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=https://raw.githubusercontent.com/petrsx/aibench/main/schema/aibench.schema.json
+# yaml-language-server: $schema=https://raw.githubusercontent.com/azxmod/aibench/main/schema/aibench.schema.json
 #
 # aibench config — profiles (one per endpoint: what to talk to; secrets
 # live in the env file each one points at, see .env.example) and prompt

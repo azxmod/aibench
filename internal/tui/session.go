@@ -13,7 +13,7 @@ package tui
 import (
 	tea "charm.land/bubbletea/v2"
 
-	"github.com/petrsx/aibench/internal/store"
+	"github.com/azxmod/aibench/internal/store"
 )
 
 // clearSession resets the store to empty — the engine behind /clear and
